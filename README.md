@@ -9,6 +9,7 @@ One folder per video, named after the video's title:
 | Folder | Video |
 |---|---|
 | [`every-moon-in-the-solar-system-ranked/`](every-moon-in-the-solar-system-ranked/) | Every Moon in the Solar System, Ranked by How Strange It Is |
+| [`europa-clipper-earth-flyby/`](europa-clipper-earth-flyby/) | Why NASA Flew Its Jupiter Probe Back to Earth |
 
 ## Licence and how to cite
 
