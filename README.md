@@ -12,6 +12,7 @@ One folder per video, named after the video's title:
 | [`every-moon-in-the-solar-system-to-scale/`](every-moon-in-the-solar-system-to-scale/) | From 660 m to 5,262 km: Every Moon in the Solar System, To Scale |
 | [`europa-clipper-earth-flyby/`](europa-clipper-earth-flyby/) | Why NASA Flew Its Jupiter Probe Back to Earth |
 | [`roman-vs-webb-vs-hubble/`](roman-vs-webb-vs-hubble/) | Same Mirror as Hubble. 100× the View. How? |
+| [`2027-sky-events-ranked-the-best-one-skips-the-us/`](2027-sky-events-ranked-the-best-one-skips-the-us/) | 2027 Sky Events, Ranked: The Best One Skips the US |
 
 ## Licence and how to cite
 

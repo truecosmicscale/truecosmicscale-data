@@ -1,0 +1,129 @@
+section,key,value,unit,source_url,source_note,status
+scope,year_covered,2027,year,https://eclipse.gsfc.nasa.gov/SEdecade/SEdecade2021.html,The calendar year this ranking covers.,derived
+rubric,rubric_max,10,points,,Rule for this video: 4 (where you can see it) + 1 (eyes) + 3 (action) + 2 (rarity) = 10.,derived
+rubric,rubric_pts_reach,4,points,,"Rule: up to 4 points for where it can be seen: London 2, New York 1, Los Angeles 1.",derived
+rubric,rubric_pts_london,2,points,,Rule: 2 points if it can be seen from London.,derived
+rubric,rubric_pts_ny,1,points,,Rule: 1 point if it can be seen from New York.,derived
+rubric,rubric_pts_la,1,points,,Rule: 1 point if it can be seen from Los Angeles.,derived
+rubric,rubric_visible_test,Eclipse: any part visible from the city. Meteor shower: predicted peak in darkness with the radiant above the horizon. Planet: up at night at opposition.,,,How 'can be seen from' is judged for each kind of event.,derived
+rubric,rubric_pts_eyes,1,points,,Rule: 1 point if eyes alone are enough (certified solar viewers for the Sun); 0 if NASA says it is subtle or can't be seen.,derived
+rubric,rubric_pts_action,3,points,,"Rule: 3 points if something obvious happens while you watch: a visible solar eclipse, or a meteor shower with IMO ZHR over 50.",derived
+rubric,rubric_pts_rarity,2,points,,Rule: 2 points if nothing as good returns within 20 years; otherwise 0.,derived
+rubric,rubric_rarity_years,20,years,,Rarity threshold in the rule.,derived
+rubric,rubric_min_zhr,50,meteors per hour (ZHR),https://imo.net/files/meteor-shower/cal2027.pdf,Entry rule: a meteor shower qualifies if IMO's 2027 ZHR is over 50.,derived
+rubric,rubric_moon_penalty_short,1,points deducted,https://imo.net/files/meteor-shower/cal2027.pdf,Rule: minus 1 when IMO says the moon-free window is short.,derived
+rubric,rubric_moon_penalty_severe,2,points deducted,https://imo.net/files/meteor-shower/cal2027.pdf,Rule: minus 2 when IMO says the full Moon severely disturbs the peak.,derived
+rubric,rubric_events_count,11,events,https://eclipse.gsfc.nasa.gov/SEdecade/SEdecade2021.html,"5 eclipses (2 solar, 3 lunar) + 3 meteor showers over ZHR 50 + 3 naked-eye planets at opposition = 11.",derived
+rubric,planets_count,3,planets,https://ssd.jpl.nasa.gov/horizons/,"Mars, Jupiter and Saturn: the naked-eye planets at opposition in 2027.",derived
+solar,tse_date,20270802,date (YYYYMMDD),https://eclipse.gsfc.nasa.gov/SEdecade/SEdecade2021.html,NASA: total solar eclipse on 2 August 2027.,sourced
+solar,tse_duration_s,383,seconds (6 min 23 s),https://eclipse.gsfc.nasa.gov/SEcatmax/SE2001-3000MaxT.html,NASA: totality lasts up to 6 min 23 s (at greatest eclipse).,sourced
+solar,tse_total_countries,"Spain, Morocco, Algeria, Tunisia, Libya, Egypt, Sudan, Saudi Arabia, Yemen, Somalia",,https://science.nasa.gov/moon/eclipses/,"NASA (science.nasa.gov, read 26 Dec 2026): totality is visible from parts of these countries. Replaces the 8-country list of GSFC SEdecade2021, which omitted Tunisia and Sudan.",sourced
+solar,tse_partial_regions,"Africa, Europe, Mid East, west and south Asia",,https://eclipse.gsfc.nasa.gov/SEdecade/SEdecade2021.html,NASA: where the partial eclipse is seen.,sourced
+solar,tse_us_visible,No,,https://eclipse.gsfc.nasa.gov/SEdecade/SEdecade2021.html,Not visible anywhere in the United States: NASA's visibility list includes no part of North America.,derived
+solar,tse_uk_view,Partial eclipse only,,https://eclipse.gsfc.nasa.gov/SEdecade/SEdecade2021.html,The UK is inside the partial zone (Europe) and outside the path of totality.,derived
+solar,tse_london_obscuration_pct,42,% of the Sun covered,https://ukeclipse.com/how-to-see-the-partial-eclipse-on-2nd-august-2027/,Secondary source only. Not shown or narrated.,weak
+solar,tse_greatest_point,"25.5 N, 33.2 E (southern Egypt)",,https://eclipse.gsfc.nasa.gov/OH/OH2027.html,NASA: point of greatest eclipse (longest totality).,sourced
+solar,tse_sun_alt_deg,82,degrees,https://eclipse.gsfc.nasa.gov/OH/OH2027.html,NASA: the Sun is 82 degrees up at greatest eclipse.,sourced
+solar,tse_path_width_km,258,km,https://eclipse.gsfc.nasa.gov/OH/OH2027.html,NASA: path of totality 258 km wide at greatest eclipse.,sourced
+solar,tse_catalog_threshold_min,6,minutes,https://eclipse.gsfc.nasa.gov/SEcatmax/SE2001-3000MaxT.html,NASA catalogue of every total eclipse lasting over 6 minutes.,sourced
+solar,tse_over6_count_century,4,eclipses,https://eclipse.gsfc.nasa.gov/SEcatmax/SE2001-3000MaxT.html,"Total eclipses over 6 min in 2001-2100: 2009, 2027, 2045, 2096 = 4.",derived
+solar,tse_longer_this_century_count,1,eclipses,https://eclipse.gsfc.nasa.gov/SEcatmax/SE2001-3000MaxT.html,Only 22 July 2009 (6 min 39 s) is longer this century.,derived
+solar,tse_2009_year,2009,year,https://eclipse.gsfc.nasa.gov/SEcatmax/SE2001-3000MaxT.html,NASA: total eclipse of 22 July 2009.,sourced
+solar,tse_2009_duration_s,399,seconds (6 min 39 s),https://eclipse.gsfc.nasa.gov/SEcatmax/SE2001-3000MaxT.html,NASA: 22 July 2009 totality 6 min 39 s.,sourced
+solar,next_longer_tse_year,2114,year,https://eclipse.gsfc.nasa.gov/SEcatmax/SE2001-3000MaxT.html,Next total eclipse longer than 6 min 23 s: 3 June 2114 (6 min 32 s).,derived
+solar,tse_years_until_longer,87,years,https://eclipse.gsfc.nasa.gov/SEcatmax/SE2001-3000MaxT.html,"2114 - 2027 = 87 years, more than 20: 2 rarity points.",derived
+solar,ase_date,20270206,date (YYYYMMDD),https://eclipse.gsfc.nasa.gov/SEdecade/SEdecade2021.html,NASA: annular solar eclipse on 6 February 2027.,sourced
+solar,ase_duration_s,471,seconds (7 min 51 s),https://eclipse.gsfc.nasa.gov/SEdecade/SEdecade2021.html,NASA: the ring lasts up to 7 min 51 s.,sourced
+solar,ase_regions,"Ring: Chile, Argentina and Uruguay at midday; the southern coast of West Africa near sunset. Partial: most of South America and large parts of Africa",,https://science.nasa.gov/moon/eclipses/,"NASA (science.nasa.gov, read 26 Dec 2026): where the 6 Feb eclipse is annular and where it is partial. Replaces the GSFC SEdecade2021 summary (Ring: Chile, Argentina, Atlantic).",sourced
+solar,ase_us_uk_visible,No,,https://eclipse.gsfc.nasa.gov/SEdecade/SEdecade2021.html,Neither the US nor the UK is in the ring or partial zone.,derived
+solar,annular_mechanism,"The Moon is farther from Earth, looks smaller than the Sun and leaves a ring",,https://science.nasa.gov/eclipses/types/,"NASA: because the Moon is farther away, it does not completely cover the Sun.",sourced
+solar,next_annular_date,20280126,date (YYYYMMDD),https://eclipse.gsfc.nasa.gov/SEdecade/SEdecade2021.html,NASA: next annular eclipse on 26 January 2028.,sourced
+solar,next_annular_duration_s,627,seconds (10 min 27 s),https://eclipse.gsfc.nasa.gov/SEdecade/SEdecade2021.html,NASA: the 2028 ring lasts up to 10 min 27 s.,sourced
+safety,solar_viewer_standard,ISO 12312-2,,https://science.nasa.gov/eclipses/safety/,NASA: safe solar viewers should meet the ISO 12312-2 standard.,sourced
+safety,sunglasses_not_safe,"Regular sunglasses, however dark, are not safe",,https://science.nasa.gov/eclipses/safety/,NASA: regular sunglasses are not safe for viewing the Sun.,sourced
+safety,totality_glasses_off,Remove viewers only when no part of the Sun's bright face is visible,,https://science.nasa.gov/eclipses/safety/,NASA: safe only when you can no longer see any part of the Sun through eclipse glasses.,sourced
+lunar,lunar_2027_count,3,eclipses,https://eclipse.gsfc.nasa.gov/LEdecade/LEdecade2021.html,"NASA: three lunar eclipses in 2027, all penumbral.",sourced
+lunar,lunar_2027_types,"All penumbral (20 Feb, 18 Jul, 17 Aug); no total or partial lunar eclipse",,https://eclipse.gsfc.nasa.gov/LEdecade/LEdecade2021.html,NASA: 2027's lunar eclipses are all penumbral.,sourced
+lunar,penumbral_description,The Moon passes through the outer part of Earth's shadow; the dimming is subtle,,https://science.nasa.gov/solar-system/moon/march-2026-total-lunar-eclipse-your-questions-answered/,"NASA: the penumbra is the outer part of the shadow, and the dimming is quite subtle.",sourced
+lunar,total_lunar_red_reason,Sunlight reaching the eclipsed Moon is filtered through Earth's atmosphere,,https://science.nasa.gov/solar-system/moon/march-2026-total-lunar-eclipse-your-questions-answered/,NASA: light reaching the Moon is filtered through a thick slice of Earth's atmosphere.,sourced
+lunar,penumbral_visual_threshold,0.6,penumbral magnitude,https://eclipse.gsfc.nasa.gov/LEcat5/figure.html,NASA: penumbral eclipses can't be seen unless the magnitude is above about 0.6.,sourced
+lunar,le_feb20_date,20270220,date (YYYYMMDD),https://eclipse.gsfc.nasa.gov/LEdecade/LEdecade2021.html,NASA: penumbral lunar eclipse on 20 February 2027.,sourced
+lunar,le_feb20_pen_mag,0.9266,penumbral magnitude,https://eclipse.gsfc.nasa.gov/OH/OH2027.html,NASA: penumbral magnitude 0.9266.,sourced
+lunar,le_feb20_regions,"Americas, Europe, Africa, Asia",,https://eclipse.gsfc.nasa.gov/LEdecade/LEdecade2021.html,NASA: where the 20 Feb eclipse is seen.,sourced
+lunar,le_feb20_city_view,"London: all of it (greatest 23:13 GMT). New York: from moonrise 17:32 EST (greatest 18:13 EST). Los Angeles: over at 17:13 PST, before moonrise 17:45 PST.",,https://eclipse.gsfc.nasa.gov/OH/OH2027.html,NASA eclipse times converted to local time and compared with computed moonrise.,derived
+lunar,le_aug17_date,20270817,date (YYYYMMDD),https://eclipse.gsfc.nasa.gov/LEdecade/LEdecade2021.html,NASA: penumbral lunar eclipse on 17 August 2027.,sourced
+lunar,le_aug17_pen_mag,0.5456,penumbral magnitude,https://eclipse.gsfc.nasa.gov/OH/OH2027.html,"NASA: penumbral magnitude 0.5456, below the 0.6 needed to see it.",sourced
+lunar,le_aug17_regions,"Pacific, Americas",,https://eclipse.gsfc.nasa.gov/LEdecade/LEdecade2021.html,NASA: where the 17 Aug eclipse is seen.,sourced
+lunar,le_aug17_city_view,"Greatest 07:14 UT = 03:14 EDT New York, 00:14 PDT Los Angeles; 08:14 BST in London, after moonset.",,https://eclipse.gsfc.nasa.gov/OH/OH2027.html,NASA eclipse time converted to local time.,derived
+lunar,le_jul18_date,20270718,date (YYYYMMDD),https://eclipse.gsfc.nasa.gov/LEdecade/LEdecade2021.html,NASA: penumbral lunar eclipse on 18 July 2027.,sourced
+lunar,le_jul18_pen_mag,0.0014,penumbral magnitude,https://eclipse.gsfc.nasa.gov/OH/OH2027.html,NASA: penumbral magnitude 0.0014.,sourced
+lunar,le_jul18_regions,"east Africa, Asia, Australia, Pacific",,https://eclipse.gsfc.nasa.gov/LEdecade/LEdecade2021.html,NASA: where the 18 Jul eclipse is seen (not the US or UK).,sourced
+lunar,last_total_lunar_date,20260303,date (YYYYMMDD),https://eclipse.gsfc.nasa.gov/LEdecade/LEdecade2021.html,NASA: the last total lunar eclipse before 2027 was 3 March 2026.,sourced
+lunar,next_total_lunar_date,20281231,date (YYYYMMDD),https://eclipse.gsfc.nasa.gov/LEdecade/LEdecade2021.html,NASA: next total lunar eclipse on 31 December 2028.,sourced
+showers,zhr_definition,"Rate an ideal observer would see in perfectly clear, dark skies with the radiant overhead",,https://imo.net/files/meteor-shower/cal2027.pdf,IMO: what the zenithal hourly rate (ZHR) means.,sourced
+showers,qua_zhr,80,meteors per hour (ZHR),https://imo.net/files/meteor-shower/cal2027.pdf,IMO 2027: Quadrantid ZHR 80+.,sourced
+showers,qua_peak_utc,2027-01-04 03:25 UT,,https://imo.net/files/meteor-shower/cal2027.pdf,IMO 2027: Quadrantid peak 4 January at 03:25 UT.,sourced
+showers,qua_peak_date,20270104,date (YYYYMMDD UT),https://imo.net/files/meteor-shower/cal2027.pdf,IMO 2027: Quadrantid peak on 4 January (UT).,sourced
+showers,qua_peak_night,20270103,date (night of 3-4 Jan),https://imo.net/files/meteor-shower/cal2027.pdf,"03:25 UT on 4 Jan = night of 3-4 Jan in the UK, evening of 3 Jan in the US.",derived
+showers,qua_peak_uncertainty_h,2.5,hours,https://imo.net/files/meteor-shower/cal2027.pdf,IMO: the peak time is uncertain by about 2.5 hours.,sourced
+showers,qua_moon,Perfect,,https://imo.net/files/meteor-shower/cal2027.pdf,IMO: conditions are perfect concerning the moonlight.,sourced
+showers,qua_moon_down,"Moon below the horizon at the peak in London, New York and Los Angeles; 9-16% lit",,https://imo.net/files/meteor-shower/cal2027.pdf,Computed moonrise and moonset for the three cities.,derived
+showers,qua_radiant,"RA 230, Dec +49",degrees,https://imo.net/files/meteor-shower/cal2027.pdf,IMO: Quadrantid radiant position at maximum.,sourced
+showers,qua_peak_local,London 03:25 GMT 4 Jan; New York 22:25 EST 3 Jan; Los Angeles 19:25 PST 3 Jan,,https://imo.net/files/meteor-shower/cal2027.pdf,IMO peak time in each city's local time.,derived
+showers,qua_radiant_alt_london_deg,44,degrees above horizon,https://imo.net/files/meteor-shower/cal2027.pdf,Radiant height from London at the IMO peak (computed).,derived
+showers,qua_radiant_alt_ny_deg,4,degrees above horizon,https://imo.net/files/meteor-shower/cal2027.pdf,Radiant height from New York at the IMO peak (computed).,derived
+showers,qua_radiant_alt_la_deg,-6,degrees (below horizon),https://imo.net/files/meteor-shower/cal2027.pdf,Radiant below the horizon from Los Angeles at the IMO peak (computed).,derived
+showers,qua_radiant_alt_ny_predawn_deg,59,degrees above horizon,https://imo.net/files/meteor-shower/cal2027.pdf,Radiant height from New York at 05:30 EST on 4 Jan (computed).,derived
+showers,qua_us_points,1,points,,"New York 1 (radiant above horizon in darkness), Los Angeles 0 (radiant below horizon).",derived
+showers,per_zhr,110,meteors per hour (ZHR),https://imo.net/files/meteor-shower/cal2027.pdf,IMO 2027: Perseid ZHR 110+.,sourced
+showers,per_peak_utc,"13 Aug 2027, 08:00-10:00 UT",,https://imo.net/files/meteor-shower/cal2027.pdf,IMO 2027: Perseid maximum 13 August 08-10 UT.,sourced
+showers,per_peak_date,20270813,date (YYYYMMDD),https://imo.net/files/meteor-shower/cal2027.pdf,IMO 2027: Perseid peak on 13 August.,sourced
+showers,per_moon,Moon-free period quite short,,https://imo.net/files/meteor-shower/cal2027.pdf,"IMO: the Moon is midway between first quarter and full, so the moon-free period is short.",sourced
+showers,per_moon_illum_pct,87,% lit at the peak,https://imo.net/files/meteor-shower/cal2027.pdf,Moon 87% lit at the Perseid peak (computed).,derived
+showers,per_peak_local,New York 04:00-06:00 EDT (dark until 04:21); Los Angeles 01:00-03:00 PDT; London 09:00-11:00 BST (after sunrise 05:42),,https://imo.net/files/meteor-shower/cal2027.pdf,IMO peak window in each city's local time.,derived
+showers,per_radiant_alt,"New York 59 deg, Los Angeles 31 deg at 08:00 UT",,https://imo.net/files/meteor-shower/cal2027.pdf,Perseid radiant height at the start of the peak (computed).,derived
+showers,per_moonset_us,New York 02:16 EDT; Los Angeles 02:44 PDT (13 Aug),,https://imo.net/files/meteor-shower/cal2027.pdf,Computed moonset on the Perseid peak morning.,derived
+showers,gem_zhr,150,meteors per hour (ZHR),https://imo.net/files/meteor-shower/cal2027.pdf,IMO 2027: Geminid ZHR 150.,sourced
+showers,gem_peak_utc,"14 Dec 2027, about 20:00 UT",,https://imo.net/files/meteor-shower/cal2027.pdf,IMO 2027: Geminid maximum centred around 20h UT on 14 December.,sourced
+showers,gem_peak_date,20271214,date (YYYYMMDD),https://imo.net/files/meteor-shower/cal2027.pdf,IMO 2027: Geminid maximum on 14 December.,sourced
+showers,gem_moon,Full Moon severely disturbs visual observations,,https://imo.net/files/meteor-shower/cal2027.pdf,IMO: the full Moon severely disturbs the Geminid maximum.,sourced
+showers,gem_moon_all_night,"Full Moon up all night at the peak (London: rises 16:28, sets 09:07; New York: 17:31 / 08:20)",,https://imo.net/files/meteor-shower/cal2027.pdf,Computed moonrise and moonset on 14 December.,derived
+showers,gem_peak_local,London 20:00 GMT (dark); New York 15:00 EST and Los Angeles 12:00 PST (daylight),,https://imo.net/files/meteor-shower/cal2027.pdf,IMO peak time in each city's local time.,derived
+showers,gem_radiant_alt_london_deg,26,degrees above horizon,https://imo.net/files/meteor-shower/cal2027.pdf,Geminid radiant height from London at the IMO peak (computed).,derived
+planets,opposition_meaning,At opposition a planet is at its brightest for the year and visible all night,,https://science.nasa.gov/solar-system/skywatching/whats-up-december-2024-skywatching-tips-from-nasa/,"NASA: at opposition, a planet is at its brightest for the year and visible all night long.",sourced
+planets,jupiter_opp_date,20270211,date (YYYYMMDD),https://ssd.jpl.nasa.gov/horizons/,JPL Horizons: Jupiter opposite the Sun in our sky on 11 Feb 2027.,sourced
+planets,mars_opp_date,20270219,date (YYYYMMDD),https://ssd.jpl.nasa.gov/horizons/,JPL Horizons: Mars opposite the Sun in our sky on 19 Feb 2027.,sourced
+planets,saturn_opp_date,20271018,date (YYYYMMDD),https://ssd.jpl.nasa.gov/horizons/,JPL Horizons: Saturn opposite the Sun in our sky on 18 Oct 2027.,sourced
+planets,mars_2027_min_dist_au,0.677919,au,https://ssd.jpl.nasa.gov/horizons/,JPL Horizons: closest Earth-Mars distance 0.6779 au on 20 Feb 2027.,sourced
+planets,mars_2027_min_dist_km,101415212,km,https://ssd.jpl.nasa.gov/horizons/,0.677919 au x 149597870.7 km = about 101 million km.,derived
+planets,mars_2027_min_dist_mi,63016491,miles,https://ssd.jpl.nasa.gov/horizons/,101415212 km / 1.609344 = about 63 million miles.,derived
+planets,mars_2027_mag,-1.3,magnitude,https://ssd.jpl.nasa.gov/horizons/,JPL Horizons: Mars magnitude about -1.3 at closest approach.,sourced
+planets,mars_2003_dist_km,56000000,km,https://science.nasa.gov/asset/hubble/hubbles-closest-view-of-mars-august-27-2003/,NASA: at the 2003 closest approach Mars was about 56 million km from Earth.,sourced
+planets,mars_2003_year,2003,year,https://science.nasa.gov/asset/hubble/hubbles-closest-view-of-mars-august-27-2003/,NASA: Mars's 2003 close approach.,sourced
+planets,mars_2027_vs_2003_ratio,1.811,times farther,https://ssd.jpl.nasa.gov/horizons/,101.4 million km / 56 million km = 1.81.,derived
+planets,mars_synodic_days,779.94,days,https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html,NASA: Mars synodic period 779.94 days.,sourced
+planets,jupiter_synodic_days,398.88,days,https://nssdc.gsfc.nasa.gov/planetary/factsheet/jupiterfact.html,NASA: Jupiter synodic period 398.88 days.,sourced
+planets,saturn_synodic_days,378.09,days,https://nssdc.gsfc.nasa.gov/planetary/factsheet/saturnfact.html,NASA: Saturn synodic period 378.09 days.,sourced
+planets,mars_synodic_years,2.135,years,https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html,779.94 days / 365.25 = 2.14 years (the longest of the three).,derived
+scores,score_tse,8,points,,Total solar eclipse: NY 0 + LA 0 + London 2 + eyes 1 + action 3 + rarity 2 = 8.,derived
+scores,score_qua,7,points,,Quadrantids: NY 1 + LA 0 + London 2 + eyes 1 + action 3 + rarity 0 - moon 0 = 7.,derived
+scores,score_per,5,points,,Perseids: NY 1 + LA 1 + London 0 + eyes 1 + action 3 + rarity 0 - moon 1 = 5.,derived
+scores,score_mars,5,points,,Mars: NY 1 + LA 1 + London 2 + eyes 1 + action 0 + rarity 0 = 5.,derived
+scores,score_jupiter,5,points,,Jupiter: NY 1 + LA 1 + London 2 + eyes 1 + action 0 + rarity 0 = 5.,derived
+scores,score_saturn,5,points,,Saturn: NY 1 + LA 1 + London 2 + eyes 1 + action 0 + rarity 0 = 5.,derived
+scores,score_gem,4,points,,Geminids: NY 0 + LA 0 + London 2 + eyes 1 + action 3 + rarity 0 - moon 2 = 4.,derived
+scores,score_ase,4,points,,Annular eclipse: NY 0 + LA 0 + London 0 + eyes 1 + action 3 + rarity 0 = 4.,derived
+scores,score_le_feb20,3,points,,Penumbral 20 Feb: NY 1 + LA 0 + London 2 + eyes 0 + action 0 + rarity 0 = 3.,derived
+scores,score_le_aug17,2,points,,Penumbral 17 Aug: NY 1 + LA 1 + London 0 + eyes 0 + action 0 + rarity 0 = 2.,derived
+scores,score_le_jul18,0,points,,Penumbral 18 Jul: not visible from any of the three cities; 0 on every rule.,derived
+scores,rank_tse,1,rank,,Highest score (8).,derived
+scores,rank_qua,2,rank,,Second-highest score (7).,derived
+scores,rank_joint3,3,rank,,"Joint third on 5: Perseids, Mars, Jupiter, Saturn.",derived
+scores,joint3_count,4,events,,Four events share third place on 5 points.,derived
+scores,rank_joint7,7,rank,,"Joint seventh on 4: Geminids, annular eclipse.",derived
+scores,joint7_count,2,events,,Two events share seventh place on 4 points.,derived
+scores,rank_le_feb20,9,rank,,Ninth (3 points).,derived
+scores,rank_le_aug17,10,rank,,Tenth (2 points).,derived
+scores,rank_le_jul18,11,rank,,Eleventh (0 points).,derived
+scores,total_uk_points,14,points,,London column: 2+2+0+2+2+2+2+0+2+0+0 = 14.,derived
+scores,total_us_points,12,points,,New York 7 + Los Angeles 5 = 12.,derived
